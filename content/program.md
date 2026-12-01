@@ -5,6 +5,8 @@ draft: false
 
 ## Workshop Schedule
 
+**Main workshop venue:** [RIKEN R-CCS, Seminar Room (1F)](/venue/).
+
 ### Presentation format
 
 - **Invited talks:** 30 minutes total — 24 minutes presentation + 6 minutes Q&A
