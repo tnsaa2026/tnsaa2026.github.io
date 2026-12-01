@@ -9,7 +9,8 @@ TNSAA 2026 will be held at the RIKEN Center for Computational Science (R-CCS) in
 
 ## RIKEN Center for Computational Science (R-CCS)
 
-**RIKEN Center for Computational Science (R-CCS)**
+**RIKEN Center for Computational Science (R-CCS)**  
+**Seminar Room (1F)**  
 7-1-26 Minatojima-minamimachi, Chuo-ku, Kobe, Hyogo 650-0047, Japan
 
 R-CCS is one of Japan’s leading research centers for high-performance computing and computational science. It is located on Port Island in Kobe, a major international port city in western Japan.
