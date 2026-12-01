@@ -18,6 +18,10 @@ For official access information, please refer to the RIKEN R-CCS directions page
 
 [RIKEN R-CCS Directions](https://www.r-ccs.riken.jp/en/directions/)
 
+## Wi-Fi
+
+Both **eduroam** and **R-CCS guest Wi-Fi** are available at the workshop venue.
+
 ---
 
 # Access
