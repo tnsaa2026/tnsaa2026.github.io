@@ -16,12 +16,6 @@ The current invited speakers for TNSAA 2026 are listed below.
 </div>
 
 <div class="person-card">
-  <div class="person-avatar placeholder">PC</div>
-  <h3>Pochung Chen</h3>
-  <p>National Tsing Hua University, Taiwan</p>
-</div>
-
-<div class="person-card">
   <div class="person-avatar placeholder">NC</div>
   <h3>Natalia Chepiga</h3>
   <p>University of Oxford, UK</p>
